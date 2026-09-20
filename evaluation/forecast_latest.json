@@ -1,0 +1,19 @@
+{
+  "as_of_date": "2026-09-18",
+  "target_date": "2026-10-30",
+  "current_mcx_price": 154381.0,
+  "current_mcx_date": "2026-09-18",
+  "mcx_reference_staleness_days": 0,
+  "base_forecast": 160412.97,
+  "bear_forecast": 156632.61,
+  "bull_forecast": 164193.33,
+  "expected_change_pct": 3.91,
+  "regime": "inflationary",
+  "xauusd_current": 4424.9,
+  "xauusd_forecast": 4581.25,
+  "usdinr_current": 95.8,
+  "usdinr_forecast": 95.35,
+  "duty_applied_pct": 15.0,
+  "basis_applied_pct": -0.68,
+  "generated_at": "2026-09-20T16:29:15.540812"
+}

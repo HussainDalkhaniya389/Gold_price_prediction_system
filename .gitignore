@@ -1,0 +1,40 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Regenerable raw data — refetched fresh every pipeline run
+data/raw/market/xauusd/
+data/raw/market/dxy/
+data/raw/market/usdinr/
+data/raw/market/oil_wti/
+data/raw/macro/
+
+# Fully derived — rebuilt from raw + code every run
+data/processed/
+data/features/
+
+# MCX full-market audit file — 189K+ rows and growing daily forever,
+# never read by any downstream script (build_features.py only reads
+# mcx_gold_history.csv, the filtered gold-only file below, which IS kept)
+data/raw/market/mcx/mcx_bhavcopy_all_history.csv
+
+# Debug artifacts
+data/raw/**/*_DEBUG_*.txt
+data/raw/**/*_403_DEBUG_*.txt
+
+# Experimental/comparison model artifacts — not used by predict.py in
+# production. Only the 30d XAUUSD/USDINR models + MCX formula engine
+# are actually loaded at inference time; these are training-history
+# byproducts from earlier horizon comparisons and Random Forest vs
+# LightGBM ablation testing. Regenerate via models/training/train.py
+# and train_usdinr.py if needed for future research.
+models/artifacts/xauusd_model_1d.joblib
+models/artifacts/xauusd_model_20d.joblib
+models/artifacts/usdinr_model_20d.joblib
+models/artifacts/random_forest_xauusd_20d.joblib
+models/artifacts/random_forest_xauusd_30d.joblib
+
+# Misc local scratch
+docs/
+scripts/preview_data.py

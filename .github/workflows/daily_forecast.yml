@@ -1,0 +1,34 @@
+name: Daily Gold Forecast Pipeline
+
+on:
+  schedule:
+    - cron: '30 17 * * 1-5'  # 23:00 IST — after MCX close, weekdays only
+  workflow_dispatch:
+
+jobs:
+  update-forecast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run daily pipeline
+        run: python run_daily_pipeline.py
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          PYTHONIOENCODING: utf-8
+
+      - name: Commit updated data and forecast
+        run: |
+          git config user.name "gold-forecast-bot"
+          git config user.email "actions@github.com"
+          git add data/ evaluation/forecast_latest.json
+          git diff --staged --quiet || git commit -m "Daily pipeline run — $(date -u +%Y-%m-%d)"
+          git push
