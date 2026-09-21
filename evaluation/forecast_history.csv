@@ -1,2 +1,3 @@
 as_of_date,target_date,current_mcx_price,current_mcx_date,mcx_reference_staleness_days,base_forecast,bear_forecast,bull_forecast,expected_change_pct,regime,xauusd_current,xauusd_forecast,usdinr_current,usdinr_forecast,duty_applied_pct,basis_applied_pct,generated_at
 2026-09-18,2026-10-30,154381.0,2026-09-18,0,160412.97,156632.61,164193.33,3.91,inflationary,4424.9,4581.25,95.8,95.35,15.0,-0.68,2026-09-20T11:59:57.654518
+2026-09-21,2026-11-02,154381.0,2026-09-18,3,159226.32,155473.92,162978.71,3.14,inflationary,4381.0,4560.31,95.81,95.08,15.0,-0.68,2026-09-21T21:11:18.973460
