@@ -1,19 +1,19 @@
 {
   "as_of_date": "2026-10-02",
   "target_date": "2026-11-13",
-  "current_mcx_price": 154381.0,
-  "current_mcx_date": "2026-09-18",
-  "mcx_reference_staleness_days": 14,
-  "base_forecast": 159639.79,
-  "bear_forecast": 155877.65,
-  "bull_forecast": 163401.93,
-  "expected_change_pct": 3.41,
+  "current_mcx_price": 150390.0,
+  "current_mcx_date": "2026-10-01",
+  "mcx_reference_staleness_days": 1,
+  "base_forecast": 159722.63,
+  "bear_forecast": 155958.54,
+  "bull_forecast": 163486.72,
+  "expected_change_pct": 6.21,
   "regime": "inflationary",
   "xauusd_current": 4162.3,
-  "xauusd_forecast": 4533.77,
+  "xauusd_forecast": 4536.12,
   "usdinr_current": 96.22,
   "usdinr_forecast": 95.88,
   "duty_applied_pct": 15.0,
   "basis_applied_pct": -0.68,
-  "generated_at": "2026-10-04T10:29:12.079081"
+  "generated_at": "2026-10-04T15:35:52.058658"
 }

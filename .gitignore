@@ -38,3 +38,8 @@ models/artifacts/random_forest_xauusd_30d.joblib
 # Misc local scratch
 docs/
 scripts/preview_data.py
+
+# Everything data-related now lives in Supabase, not git
+data/
+evaluation/forecast_latest.json
+evaluation/forecast_history.csv
