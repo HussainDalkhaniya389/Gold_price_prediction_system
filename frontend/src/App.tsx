@@ -85,14 +85,14 @@ const formatDate = (date: string | null | undefined) => {
   return parsed.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
 };
 
-const formatTimestamp = (value: string | null | undefined) => {
-  if (!value) return 'Timestamp unavailable';
-  const parsed = new Date(value);
-  if (Number.isNaN(parsed.getTime())) return formatDate(value);
-  return parsed.toLocaleString('en-IN', {
-    day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit',
-  });
-};
+// const formatTimestamp = (value: string | null | undefined) => {
+//   if (!value) return 'Timestamp unavailable';
+//   const parsed = new Date(value);
+//   if (Number.isNaN(parsed.getTime())) return formatDate(value);
+//   return parsed.toLocaleString('en-IN', {
+//     day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit',
+//   });
+// };
 
 const dayDifference = (from: string | null | undefined, to: string | null | undefined) => {
   if (!from || !to) return null;
@@ -279,7 +279,7 @@ function App() {
               <div className="telemetry-divider" />
               <div className="telemetry-item"><span className="telemetry-label">FORECAST AS OF</span><strong>{formatDate(forecast.as_of_date)}</strong></div>
               <div className="telemetry-divider telemetry-hide-mobile" />
-              <div className="telemetry-item telemetry-sync"><span className="telemetry-label">GENERATED AT</span><strong>{formatTimestamp(forecast.generated_at)}</strong></div>
+              {/* <div className="telemetry-item telemetry-sync"><span className="telemetry-label">GENERATED AT</span><strong>{formatTimestamp(forecast.generated_at)}</strong></div> */}
             </section>
 
             {isOldForecast && (
@@ -302,7 +302,7 @@ function App() {
               </div>
               <div className="market-reference-value">
                 <strong className="mono">{formatINR(currentPrice)}</strong>
-                <span>Latest stored close · {formatDate(forecast.current_mcx_date)}</span>
+                <span>Latest Gold Price · {formatDate(forecast.current_mcx_date)}</span>
               </div>
             </section>
 
