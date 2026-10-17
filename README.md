@@ -1,4 +1,4 @@
-# 🪙 Gold Price Prediction System
+# 🪙 Gold Alpha - Gold Price Prediction System
 
 **A machine learning system that forecasts Indian gold prices (MCX) 30 days ahead — and proves, rigorously, that it actually works.**
 
