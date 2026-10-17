@@ -211,3 +211,52 @@ h1 { font: 800 clamp(28px, 4vw, 42px)/1.15 Manrope, sans-serif; letter-spacing: 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* GoldAlpha readability pass: brighten muted text across the dashboard. */
+:root {
+  --muted: #b8ad96;
+  --muted-dark: #918773;
+}
+
+.subtitle,
+.market-reference-copy p,
+.market-reference-value span,
+.scenario-sub,
+.section-aside,
+.parameter-heading p,
+.parameter-values small,
+.parameter-caption,
+.panel-heading p,
+.context-intro,
+.chart-summary > span,
+.chart-footer,
+.architecture-row p,
+.context-row span,
+.context-note,
+.footer,
+.loading-panel span,
+.empty-chart,
+.empty-chart span,
+.refresh-meta span,
+.refresh-meta small,
+.telemetry-label,
+.notice p,
+.notice small,
+.target-date span,
+.chart-select-wrap select,
+.chart-select-wrap select option {
+  color: #b8ad96;
+}
+
+/* Keep small technical labels readable while preserving the gold palette. */
+.eyebrow,
+.section-kicker,
+.section-title-row .section-kicker,
+.brand-copy small,
+.model-chip,
+.architecture-index,
+.chart-footer,
+.footer a {
+  color: #c0ad7d;
+}
